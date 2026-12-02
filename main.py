@@ -1,16 +1,25 @@
-class Project:
+class SStudent:
 
-    def_init_(self, name, age):
-        self.name = name
-        sefl.age = age
+    strean = 'cse'
 
-    def sing(self, song)
-        return "{} sings {}". format(self.name, song)
+    def _init_(self, roll):
+        self.roll = roll
+    
+    def setAddress(self, address):
+        self.address = address
 
-    def dance(self, dance)
-        return "{} is now dancing {}". format(self.name, dance)
+    def getAddress(self):
+        return self.address 
 
-    blu = Parrot("Blu", 10)
+add = CSStudent(101)
+add.setAddress("Pune, Maharastra")
+print(add.getAddress())
 
-    print(blu.sing("'Happy'"))
-    print(blu.dance())
+a = CSStudent(101)
+b = CSStudent(102)
+
+print(a.stream)
+print(b.stream)
+print(a.roll)
+
+print(CSStudent.stream)
